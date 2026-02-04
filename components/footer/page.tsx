@@ -6,7 +6,7 @@ export default function FooterComponent(){
           
           {/* Brand */}
           <div>
-            <h2 className="text-xl font-semibold text-white">YourBrand</h2>
+            <h2 className="text-xl font-semibold text-white">Vawina Coaching</h2>
             <p className="mt-4 text-sm text-gray-400">
               Building modern digital experiences with clean design and scalable
               architecture.
@@ -79,7 +79,7 @@ export default function FooterComponent(){
 
         {/* Divider */}
         <div className="mt-12 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} YourBrand. All rights reserved.
+          © {new Date().getFullYear()} Vawina Coaching. All rights reserved.
         </div>
       </div>
     </footer>

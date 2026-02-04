@@ -32,7 +32,7 @@ export default function RootLayout({children}: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body className={`${roboto.variable} ${anton.variable}`}>
-        <AuthProvider>
+        {/* <AuthProvider> */}
           <HeroProvider>
             <NavComponent/>
             <>
@@ -40,7 +40,7 @@ export default function RootLayout({children}: { children: React.ReactNode }) {
             </>
             <FooterComponent />
           </HeroProvider>
-        </AuthProvider>
+        {/* </AuthProvider> */}
       </body>
     </html>
   );
